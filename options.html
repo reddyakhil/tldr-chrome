@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>TLDR settings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="options">
+  <h1><img src="icons/icon48.png" alt="" /> TLDR settings</h1>
+
+  <label for="apiKey">Anthropic API key</label>
+  <div class="row">
+    <input id="apiKey" type="password" placeholder="sk-ant-..." autocomplete="off" />
+    <button id="toggleKey" class="secondary">Show</button>
+  </div>
+  <p class="muted small">Stored only in this browser (chrome.storage.local) and sent only to api.anthropic.com. Get a key at console.anthropic.com.</p>
+
+  <label for="model">Default model</label>
+  <select id="model"></select>
+  <label for="customModel" class="small muted">Or a custom model ID (overrides the dropdown if set)</label>
+  <input id="customModel" type="text" placeholder="e.g. claude-sonnet-5-5" />
+
+  <label for="prompt">Prompt</label>
+  <textarea id="prompt" rows="12" spellcheck="false"></textarea>
+  <p class="muted small">The page text is sent along with this prompt. You can also edit it right in the side panel.</p>
+
+  <label for="maxChars">Max characters sent per page</label>
+  <input id="maxChars" type="number" min="1000" step="1000" />
+
+  <div class="row actions">
+    <button id="save" class="primary">Save</button>
+    <button id="test" class="secondary">Test key</button>
+    <button id="reset" class="link-btn">Reset prompt to default</button>
+    <span id="status" class="muted"></span>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

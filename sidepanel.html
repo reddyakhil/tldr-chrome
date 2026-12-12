@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="panel">
+  <div class="top">
+    <header>
+      <div class="brand"><img src="icons/icon32.png" alt="" /> TLDR</div>
+      <div class="header-actions">
+        <select id="model" title="Model"></select>
+        <button id="refresh" class="icon-btn" title="Reload page text and re-run">↻</button>
+        <button id="editPrompt" class="icon-btn" title="Edit prompt">✎</button>
+        <button id="openOptions" class="icon-btn" title="Settings">⚙</button>
+      </div>
+    </header>
+
+    <div id="source" class="source"></div>
+
+    <div id="error" class="error hidden"></div>
+  </div>
+
+  <div id="thread" class="thread"></div>
+
+  <form id="composer" class="composer">
+    <textarea id="question" rows="1" placeholder="Ask about this page…"></textarea>
+    <button id="send" class="primary" type="submit" title="Send (Enter)">↑</button>
+    <button id="stop" class="primary hidden" type="button" title="Stop">■</button>
+  </form>
+
+  <dialog id="promptDialog" class="prompt-dialog">
+    <form method="dialog" id="promptForm">
+      <div class="dialog-head">
+        <strong>Edit prompt</strong>
+        <span class="muted small"><span id="promptState"></span> · <button type="button" id="resetPrompt" class="link-btn">Reset</button></span>
+      </div>
+      <textarea id="prompt" spellcheck="false"></textarea>
+      <p class="muted small">Runs when you open the side bar. The page text is sent along with it.</p>
+      <div class="row dialog-actions">
+        <span class="spacer"></span>
+        <button type="button" id="cancelPrompt" class="link-btn">Cancel</button>
+        <button type="button" id="savePrompt" class="secondary">Save</button>
+        <button type="button" id="saveRunPrompt" class="primary">Save &amp; run</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="common.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
