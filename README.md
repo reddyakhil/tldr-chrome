@@ -4,7 +4,7 @@ A Chrome extension that summarizes the page you're on, or any text you select, i
 
 ## Features
 
-- One click (or `Alt+Shift+T`) opens a side panel and summarizes the current page
+- One click opens a side panel and summarizes the current page. Keyboard shortcut: `Option+Shift+T` on Mac, `Alt+Shift+T` on Windows and Linux
 - Right-click selected text and choose "TLDR selection" to summarize just that
 - Ask follow-up questions about the page
 - Editable prompt, model picker, and a custom model ID option
